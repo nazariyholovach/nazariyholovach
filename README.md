@@ -6,7 +6,7 @@ I'm a **Software Engineer** who enjoys understanding how things work and figurin
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 #### Languages
 ![Go](https://img.shields.io/badge/Golang-00ADD8?style=for-the-badge&logo=go&logoColor=white)
@@ -39,7 +39,7 @@ I'm a **Software Engineer** who enjoys understanding how things work and figurin
 
 ---
 
-## 📬 Let's Connect
+### 📬 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazariy-holovach-a6a30738a/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nazariyholovach)
