@@ -16,16 +16,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install gh-space-shooter
+        run: pip install gh-space-shooter==2.0.5
 
       - name: Generate space-shooter.gif
-        uses: czl9707/gh-space-shooter@v2
-        with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          output-path: dist/space-shooter.gif
-          strategy: random
-          no-commit: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          gh-space-shooter ${{ github.repository_owner }} --output dist/space-shooter.gif --strategy random
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
