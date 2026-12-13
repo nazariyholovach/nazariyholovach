@@ -2,6 +2,12 @@
 
 I'm a **Software Engineer** who enjoys understanding how things work and figuring out how to build them better. I like architecting systems, solving interesting problems, and experimenting with different ideas and technologies. I'm always curious to explore something new and turn ideas into working projects.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nazariyholovach/nazariyholovach/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nazariyholovach/nazariyholovach/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" width="100%" src="https://raw.githubusercontent.com/nazariyholovach/nazariyholovach/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ---
 
 ## 🛠️ Tech Stack
